@@ -1,0 +1,49 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "nebulapaper",
+          "appId": "1:243422602236:android:256887a2fce0d077da8879",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "nebulapaper",
+          "appId": "1:243422602236:ios:19c4560bc6e24641da8879",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "nebulapaper",
+          "appId": "1:243422602236:ios:19c4560bc6e24641da8879",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "nebulapaper",
+          "configurations": {
+            "android": "1:243422602236:android:256887a2fce0d077da8879",
+            "ios": "1:243422602236:ios:19c4560bc6e24641da8879",
+            "macos": "1:243422602236:ios:19c4560bc6e24641da8879",
+            "web": "1:243422602236:web:de9aaa3e08419f77da8879",
+            "windows": "1:243422602236:web:3045ea0d83f01be5da8879"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

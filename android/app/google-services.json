@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "243422602236",
+    "project_id": "nebulapaper",
+    "storage_bucket": "nebulapaper.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243422602236:android:256887a2fce0d077da8879",
+        "android_client_info": {
+          "package_name": "com.nebulapaper.wallapp.next"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUdsHtchtu0jKhoMdO9ADplvqSjzHMbck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
